@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10070d">
+  <title>إلى ملاك ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div id="particles"></div>
+  <div id="petalLayer"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="brand-dot"></span> حكاية ملاك</div>
+    <div class="topbar-note">شي صغير… بس من القلب</div>
+  </header>
+
+  <!-- مشغل الأغنية خارج المشاهد حتى تستمر أثناء التنقل -->
+  <aside class="music-dock">
+    <div class="music-meta">
+      <span class="music-equalizer"><i></i><i></i><i></i><i></i></span>
+      <div><strong>حبيبتي ملاك</strong><small>عمرو دياب</small></div>
+    </div>
+    <button id="musicButton" class="music-button" type="button">
+      <span id="musicIcon">▶</span>
+      <span id="musicLabel">شغّل الأغنية</span>
+    </button>
+    <div id="youtubePlayer" class="youtube-player"></div>
+  </aside>
+
+  <main>
+    <!-- المشهد الأول -->
+    <section class="scene active" id="scene-0">
+      <div class="scene-inner intro-layout">
+        <p class="eyebrow">في حكايات بتبلّش من دون موعد</p>
+        <h1 class="hero-title">لما المبرمج يقرر يحب…<br><span>هيك النتيجة.</span></h1>
+        <p class="intro-copy">مشروع صغير، بس كل تفصيلة فيه إلها معنى ❤️</p>
+
+        <div class="rose-stage">
+          <div class="rose-glow"></div>
+          <div class="rose">
+            <div class="stem"></div>
+            <div class="leaf leaf-left"></div>
+            <div class="leaf leaf-right"></div>
+            <div class="bloom">
+              <span class="petal petal-1"></span>
+              <span class="petal petal-2"></span>
+              <span class="petal petal-3"></span>
+              <span class="petal petal-4"></span>
+              <span class="petal petal-5"></span>
+              <span class="petal petal-6"></span>
+              <span class="petal petal-7"></span>
+              <span class="petal petal-8"></span>
+              <span class="rose-center"></span>
+            </div>
+          </div>
+          <span class="rose-spark spark-a">✦</span>
+          <span class="rose-spark spark-b">✧</span>
+          <span class="rose-spark spark-c">✦</span>
+        </div>
+
+        <button class="primary-button" data-next="1">افتحي الحكاية <span>←</span></button>
+        <p class="tiny-hint">اضغطي… لسه في أشياء حلوة بالطريق</p>
+      </div>
+    </section>
+
+    <!-- المشهد الثاني -->
+    <section class="scene" id="scene-1">
+      <div class="scene-inner">
+        <p class="eyebrow">الفصل الأول</p>
+        <h2 class="section-title">حكايتنا <span>♡</span></h2>
+        <p class="section-lead">في أشياء بسيطة بتضل بالبال… حتى لو مرّ عليها وقت.</p>
+
+        <div class="memory-grid">
+          <article class="memory-card">
+            <div class="memory-photo photo-one"><span>✧</span><small>مكان للذكرى الأولى</small></div>
+            <div class="memory-caption">
+              <b>أول الحكاية</b>
+              <p>في بداية ما بتكون عادية، حتى لو كانت بكلمة بسيطة.</p>
+            </div>
+          </article>
+
+          <article class="memory-card memory-tilt">
+            <div class="memory-photo photo-two"><span>♡</span><small>لحظة ما بتننسى</small></div>
+            <div class="memory-caption">
+              <b>تفاصيل صغيرة</b>
+              <p>أحيانًا أجمل الذكريات هي اللي ما خططنا إلها.</p>
+            </div>
+          </article>
+
+          <article class="memory-card">
+            <div class="memory-photo photo-three"><span>✦</span><small>إشي من أيامنا</small></div>
+            <div class="memory-caption">
+              <b>ضحكة من القلب</b>
+              <p>يا بنت الحلال، شو عملتي بقلبي 😂❤️</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="memory-note">هاي أماكن جاهزة لصوركم وذكرياتكم الحقيقية.</p>
+        <button class="primary-button" data-next="2">كمّلي <span>←</span></button>
+      </div>
+    </section>
+
+    <!-- المشهد الثالث -->
+    <section class="scene" id="scene-2">
+      <div class="scene-inner letter-layout">
+        <p class="eyebrow">الفصل الثاني</p>
+        <h2 class="section-title">إلك يا ملاك <span>♡</span></h2>
+
+        <div class="letter-card">
+          <div class="letter-top"><span>رسالة صغيرة</span><span>♥</span></div>
+          <p id="letterText" class="letter-text"></p>
+          <span id="typingCursor" class="typing-cursor">|</span>
+          <div class="letter-bottom">من قلب اختار يكتبلك هالكلام</div>
+        </div>
+
+        <div class="secret-area">
+          <p>في نجوم مخبّاية إلها حكي… جرّبي اضغطي عليها ✨</p>
+          <div class="secret-stars">
+            <button class="secret-star" data-message="وجودك لحاله بخلّي التفاصيل ألطف.">✦</button>
+            <button class="secret-star" data-message="يا ملاك، بتمنالك أيام تشبه قلبك الحلو.">✧</button>
+            <button class="secret-star" data-message="وإذا ضحكتي هسا، اعتبري المهمة نجحت 😂❤️">✦</button>
+          </div>
+          <div id="secretMessage" class="secret-message"></div>
+        </div>
+
+        <button class="primary-button" data-next="3">لآخر الحكاية <span>←</span></button>
+      </div>
+    </section>
+
+    <!-- المشهد الرابع -->
+    <section class="scene final-scene" id="scene-3">
+      <div class="scene-inner final-layout">
+        <p class="eyebrow">وهيك منودّع سنة ونستقبل سنة</p>
+
+        <div class="year-transition">
+          <span class="old-year">2026</span>
+          <span class="year-arrow">✧</span>
+          <span class="new-year">2027</span>
+        </div>
+
+        <p class="final-copy">سنة جديدة… وأمنيات حلوة إلك بكل أيامها.</p>
+        <h2 class="final-love">بعشقك</h2>
+        <p class="final-sub">يا ملاك ❤️</p>
+
+        <div class="fairy-lights">
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <button class="outline-button" id="replayButton">نرجع من الأول ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="scene-nav" aria-label="التنقل بين المشاهد">
+    <button class="nav-dot active" data-scene="0" aria-label="المشهد الأول"></button>
+    <button class="nav-dot" data-scene="1" aria-label="المشهد الثاني"></button>
+    <button class="nav-dot" data-scene="2" aria-label="المشهد الثالث"></button>
+    <button class="nav-dot" data-scene="3" aria-label="المشهد الرابع"></button>
+  </nav>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="script.js"></script>
+</body>
+</html>
